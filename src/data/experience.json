@@ -2,17 +2,19 @@
   {
     "role": "Data Scientist",
     "organization": "Medidata Solutions (a Dassault Systèmes company)",
+    "employmentType": "Full-time",
     "startDate": "Aug 2025",
     "endDate": "Present",
     "experiences": [
-      "Developing a next-gen ML Prediction Service (Coder+) for intelligent medical coding using RAG architecture with vector embedded MedDRA and WHODrug data stored in Mongo Vector DB",
-      "Developing Edit Check Generation, Duplimarker and Deduplication Microservices using HNSW for efficient retrieval of similar edit checks"
+      "Build terminology-aware retrieval-augmented coding services over MedDRA and WHODrug using MongoDB Vector Search.",
+      "Develop HNSW-based similarity retrieval for edit-check generation and deduplication microservices."
     ],
     "imageSrc": "organizations/medidata.jpeg"
   },
   {
     "role": "Data Science Intern (Spring 2025)",
     "organization": "Medidata Solutions (a Dassault Systèmes company)",
+    "employmentType": "Internship",
     "startDate": "Feb 2025",
     "endDate": "Jun 2025",
     "experiences": [
@@ -25,66 +27,69 @@
   {
     "role": "Data Scientist (Research Assistant)",
     "organization": "New York University",
+    "employmentType": "Part-time",
     "startDate": "Jan, 2024",
     "endDate": "May 2025",
     "experiences": [
-      "Built NYU Mate, a GenAI academic assistant using LLaMA 2 and LangChain-based RAG pipeline, improving student support satisfaction by 18%.",
-      "Developed retrieval-augmented search over NYU’s academic and policy documents, achieving over 92% accuracy in answer relevancy.",
-      "Collaborated with university departments and implemented scalable backend with FastAPI and vector search (FAISS), reducing student query response time by 65%."
+      "Built NYU Mate, a LLaMA 2 and LangChain RAG assistant over university academic and policy documents; student support satisfaction improved 18%.",
+      "Measured answer relevancy above 92% and reduced student query response time by 65% using FAISS retrieval and a FastAPI backend."
     ],
     "imageSrc": "organizations/nyu.png"
   },
   {
     "role": "Data Science Intern (Summer 2024)",
     "organization": "Medidata Solutions (a Dassault Systèmes company)",
+    "employmentType": "Internship",
     "startDate": "May 2024",
     "endDate": "Aug 2024",
     "experiences": [
       "Automated clinical trial consent workflows using NLP and Large Language Models (LLMs), cutting setup time by 45% and costs by $6 million annually",
       "Boosted document processing efficiency by 20% with a custom algorithm for multilingual text extraction, eliminating manual language annotation",
-      "Achieved 98% accuracy in form-field mapping using AWS Bedrock and Claude AI, reducing annotation time by 87% (15min to 2min)"
+      "Reduced form-field mapping annotation time from 15 minutes to 2 minutes using AWS Bedrock and Claude."
     ],
     "imageSrc": "organizations/medidata.jpeg"
   },
   {
     "role": "Data Scientist",
     "organization": "C5i (formerly known as Course5i)",
+    "employmentType": "Full-time",
     "startDate": "Feb 2023",
     "endDate": "Aug 2023",
     "experiences": [
-      "Built Apriori-based Market Basket Model to drive upsell strategies for a Fortune 500 client, boosting revenue opportunity identification by 26%.",
-      "Developed high-value customer segmentation using clustering and purchase behavior, achieving 94% targeting accuracy.",
-      "Led insights automation pipeline development for weekly business reporting, reducing manual workload by 80%."
+      "Built market-basket and customer-segmentation models for commercial targeting, improving opportunity identification by 26% and targeting accuracy to 94%.",
+      "Automated weekly business reporting pipelines, reducing manual reporting effort by 80%."
     ],
     "imageSrc": "organizations/c5i.png"
   },
   {
     "role": "Data Scientist",
     "organization": "West Pharmaceutical Services",
+    "employmentType": "Full-time",
     "startDate": "Aug 2022",
     "endDate": "Feb 2023",
     "experiences": [
-      "Deployed real-time computer vision models (XceptionNet) to detect cosmetic defects in syringe products, increasing inspection accuracy to 92%.",
-      "Automated root-cause defect analysis using time-series clustering, reducing quality investigation time by 40%.",
-      "Collaborated with manufacturing teams across 3 continents, aligning ML solutions with FDA and ISO 13485 compliance."
+      "Deployed real-time XceptionNet computer-vision models for syringe inspection, reaching 92% inspection accuracy.",
+      "Applied time-series clustering to defect root-cause workflows, reducing investigation time by 40% in FDA- and ISO 13485-regulated manufacturing."
     ],
     "imageSrc": "organizations/west.png"
   },
   {
     "role": "Associate Data Scientist",
     "organization": "West Pharmaceutical Services",
+    "employmentType": "Full-time",
     "startDate": "Jul 2020",
     "endDate": "Jul 2022",
     "experiences": [
-      "Developed NLP-based document parsing system for internal West documents, improving keyword mapping and retrieval accuracy by 23%.",
-      "Built robust ELT pipelines on Azure Data Factory for 6+ data sources, reducing data preparation time by 40%",
-      "Used Azure ML Studio for model deployment in GxP environments, ensuring reproducibility and traceability in production pipelines."
+      "Built NLP document parsing for internal document retrieval, improving keyword mapping and retrieval accuracy by 23%.",
+      "Orchestrated ELT across 6+ sources with Azure Data Factory, reducing data preparation time by 40%.",
+      "Deployed models in GxP environments using Azure ML with reproducibility and traceability requirements."
     ],
     "imageSrc": "organizations/west.png"
   },
   {
     "role": "Data Science Intern",
     "organization": "West Pharmaceutical Services",
+    "employmentType": "Internship",
     "startDate": "Jan 2020",
     "endDate": "Jun 2020",
     "experiences": [

@@ -23,8 +23,12 @@ export default function TechStack() {
   }, [selected]);
 
   return (
-    <section id="techstack" className="max-w-full mx-auto px-4 py-12 sm:py-16">
-      <h2 className="text-3xl sm:text-4xl font-extrabold text-center bg-gradient-to-r from-blue-700 via-blue-500 to-blue-800 bg-clip-text text-transparent mb-12 tracking-tight">
+    <section
+      id="techstack"
+      aria-labelledby="techstack-title"
+      className="max-w-full mx-auto px-4 py-12 sm:py-16"
+    >
+      <h2 id="techstack-title" className="text-3xl sm:text-4xl font-extrabold text-center bg-gradient-to-r from-blue-700 via-blue-500 to-blue-800 bg-clip-text text-transparent mb-12 tracking-tight">
         Tech Stack
       </h2>
       <div className="flex flex-wrap justify-center gap-2 sm:gap-3 mb-8">

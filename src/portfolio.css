@@ -1,0 +1,53 @@
+:root {
+  --portfolio-primary: #243247;
+  --portfolio-primary-strong: #18263a;
+  --portfolio-secondary: #356b5e;
+  --portfolio-secondary-strong: #28564d;
+  --portfolio-secondary-soft: #e9f1ed;
+  --portfolio-tertiary: #985632;
+  --portfolio-tertiary-soft: #f5ece5;
+  --portfolio-paper: #faf9f6;
+  --portfolio-white: #fff;
+  --portfolio-text: #435160;
+  --portfolio-muted: #667381;
+  --portfolio-border: #e3dfd6;
+  color: var(--portfolio-primary);
+  background: var(--portfolio-paper);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--portfolio-paper);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--portfolio-secondary-soft);
+  color: var(--portfolio-secondary-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}

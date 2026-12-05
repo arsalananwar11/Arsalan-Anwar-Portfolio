@@ -1,28 +1,27 @@
 :root {
-    /*Elegant Data Science Color Palette*/
-    --color-primary: #0ea5e9; /* Elegant indigo */
-    --color-primary-light: #74cbf3; /* Light indigo */
-    --color-primary-dark: #076d9c; /* Dark indigo */
-    --color-secondary: #F8F9FB; /* Ultra light background */
-    --color-secondary-light: #F1F3F6;
-    --color-accent: #076d9c; /* Refined cyan accent */
-    --color-accent-light: #e2b7b7;
-    --color-success: #059669; /* Professional emerald */
-    --color-warning: #D97706; /* Warm amber for highlights */
-    --color-soft: #cbe0ef; /* Soft blue for soft elements */
-    --color-danger: #dc2626; /* Strong red for errors */
+    --color-primary: var(--portfolio-primary);
+    --color-primary-light: #60777d;
+    --color-primary-dark: var(--portfolio-primary-strong);
+    --color-secondary: var(--portfolio-secondary-soft);
+    --color-secondary-light: var(--portfolio-tertiary-soft);
+    --color-accent: var(--portfolio-secondary);
+    --color-accent-light: var(--portfolio-tertiary-soft);
+    --color-success: var(--portfolio-secondary);
+    --color-warning: var(--portfolio-tertiary);
+    --color-soft: var(--portfolio-secondary-soft);
+    --color-danger: #a83e3e;
     
     /* Background Colors */
-    --color-bg: #FFFFFF; /* Pure white background */
-    --color-bg-light: #F8F9FB; /* Softer light gray */
-    --color-bg-card: #FFFFFF; /* Clean white cards */
-    --color-bg-card-hover: #F8F9FB;
-    --color-bg-section: #F1F3F6; /* Subtle section backgrounds */
+    --color-bg: var(--portfolio-white);
+    --color-bg-light: var(--portfolio-paper);
+    --color-bg-card: var(--portfolio-white);
+    --color-bg-card-hover: var(--portfolio-secondary-soft);
+    --color-bg-section: var(--portfolio-secondary-soft);
     
     /* Text Colors */
-    --color-text-primary: #0e3de9; /* Dark slate for primary text */
-    --color-text-secondary: #475569; /* Medium gray */
-    --color-text-muted: #4d4f50; /* Muted gray */
+    --color-text-primary: var(--portfolio-primary);
+    --color-text-secondary: var(--portfolio-text);
+    --color-text-muted: var(--portfolio-muted);
     --color-text-light: #ffffff; /* White text on dark backgrounds */
     
     /* Button Colors */
@@ -32,8 +31,8 @@
     --color-btn-text: #ffffff;
     
     /* Border Colors */
-    --color-border: #e2e8f0; /* Light border */
-    --color-border-light: #f1f5f9;
+    --color-border: var(--portfolio-border);
+    --color-border-light: var(--portfolio-secondary-soft);
     
     /* Shadows */
     --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
@@ -44,12 +43,12 @@
     --shadow-data: 0 8px 25px -8px rgb(37 99 235 / 0.3);
     
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
-    --gradient-secondary: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
-    --gradient-accent: linear-gradient(135deg, #0ea5e9 0%, #38bdf8 100%);
-    --gradient-hero: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 50%, #f8fafc 100%);
-    --gradient-skill: linear-gradient(135deg, #ddebf8 0%, #cbe0ef 50%, #ddebf8 100%);
-    --gradient-data: linear-gradient(135deg, #2563eb 0%, #1d4ed8 25%, #0ea5e9 75%, #38bdf8 100%);
+    --gradient-primary: linear-gradient(135deg, var(--portfolio-primary) 0%, var(--portfolio-secondary) 100%);
+    --gradient-secondary: linear-gradient(135deg, var(--portfolio-paper) 0%, var(--portfolio-secondary-soft) 100%);
+    --gradient-accent: linear-gradient(135deg, var(--portfolio-secondary) 0%, var(--portfolio-tertiary) 100%);
+    --gradient-hero: linear-gradient(135deg, var(--portfolio-paper) 0%, var(--portfolio-secondary-soft) 52%, var(--portfolio-tertiary-soft) 100%);
+    --gradient-skill: linear-gradient(135deg, var(--portfolio-secondary-soft) 0%, var(--portfolio-paper) 50%, var(--portfolio-tertiary-soft) 100%);
+    --gradient-data: linear-gradient(135deg, var(--portfolio-primary) 0%, var(--portfolio-secondary) 62%, var(--portfolio-tertiary) 100%);
     
     /* Typography */
     --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
@@ -102,7 +101,7 @@
     /* Legacy Variables (for compatibility) */
     --color-normal-text: var(--color-text-primary);
     --color-dark-bg-text: var(--color-text-primary);
-    --color-btn-text: var(--color-btn-text);
+    --color-btn-text: #fff;
     --color-dark: var(--color-bg-card);
     --font-inter: var(--font-primary);
     --font-roboto: var(--font-primary);

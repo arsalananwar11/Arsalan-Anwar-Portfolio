@@ -1,10 +1,17 @@
-# My Portfolio
+# Arsalan Anwar — Portfolio
 
-Welcome to my portfolio repository! This repository contains the source code for my personal portfolio website.
+Personal portfolio for Arsalan Anwar, a Senior Applied & Research Scientist focused on post-training, empirical evaluation, inference systems, and production machine learning.
 
 ## Overview
 
-This portfolio showcases my skills, projects, certifications, and experience in web development. It serves as a central hub for anyone interested in learning more about my work and capabilities.
+The site presents public personal projects and academic research alongside a complete archive of professional experience, education, leadership, and certifications.
+
+## Pages
+
+- **Home (`/`)**: Executive summary, measurable outcomes, chronological experience, and selected leadership.
+- **Projects (`/projects`)**: Public personal projects with animated workflows and a filterable project archive. Employer systems are not presented as case studies.
+- **Research & publications (`/research`)**: A separate archive of papers, citation details, abstracts, available publication links, and the Google Scholar profile.
+- **Credentials (`/credentials`)**: Searchable certifications and filterable leadership, teaching, speaking, and community work.
 
 ## Deployment
 
@@ -12,20 +19,14 @@ The portfolio is deployed and can be accessed [here](https://arsalananwar.netlif
 
 ## Features
 
-- **Projects**: View details about the projects I've worked on, including descriptions, technologies used, and links to GitHub repositories or live demos.
-- **Certifications**: Explore the certifications I've obtained, along with brief descriptions and verification links.
-- **Experience**: Learn about my professional experience, including roles, responsibilities, and achievements.
-- **Tech Stack**: Discover the technologies and tools I'm proficient in, organized into categories for easy reference.
-- **Carousel**: The portfolio includes a carousel component that enables smooth scrolling and navigation through project and certification cards. The carousel provides an intuitive and interactive way to explore the content.
-  - **Dynamic Navigation**: Next and previous buttons are hidden by default and become visible only when overflow occurs, ensuring a clutter-free user experience while still providing easy navigation through the content.
+- **Responsive navigation** between the home page, projects, credentials, experience, and contact.
+- **Filterable archives** for projects, leadership, and 23 certifications.
+- **Route-specific metadata**, Open Graph and Twitter cards, Person and WebSite JSON-LD, `sitemap.xml`, and `robots.txt`.
+- **Accessible interactions** with keyboard-operable menus, image carousels, archive filters, semantic page landmarks, and reduced-motion support.
 
-## Technologies Used
+## Technologies
 
-- HTML
-- CSS
-- JavaScript
-- React.js
-- Netlify (for deployment)
+React, Vite, Tailwind CSS, and CSS modules.
 
 ## How to Contribute
 
