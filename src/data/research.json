@@ -1,7 +1,34 @@
 [
   {
+    "title": "Time of infusion does not impact outcomes following CAR T cell therapy in B cell lymphoma: A pooled analysis of 1,545 clinical trial patients",
+    "conference": "American Society of Hematology (ASH) Annual Meeting",
+    "year": "2026",
+    "link": "https://onlineprogram.hematology.org/paper-details.aspx?pid=683427",
+    "linkLabel": "View ASH abstract & poster details",
+    "presentation": "Upcoming poster presentation · Poster #4475 · Dec 13, 2026",
+    "session": "Outcomes Research: Lymphoid Malignancies Excluding Plasma Cell Disorders: Poster II",
+    "authors": [
+      "Soon Jye Kho, PhD",
+      "Arsalan Anwar, MS",
+      "Sheila Diamond, MS, CGC",
+      "Penelope Lafeuille, MS",
+      "David Aaron Russler-Germain, MD, PhD",
+      "Mark Raymond Dowling, PhD",
+      "Michael Dickinson, MBBS (Hons), DMedSci FRACP, FRCPA",
+      "Edward R. Scheffer Cliff, MD, MPH"
+    ],
+    "abstract": "This collaborative analysis pooled data from nine clinical trials to evaluate whether time of CAR T-cell infusion was associated with outcomes for patients with B-cell lymphoma. The analysis found no significant association between infusion time and response, progression-free survival, or overall survival.",
+    "impact": "Provides evidence from 1,545 clinical-trial patients to inform CAR T-cell scheduling: the observed outcomes support planning infusion times around institutional workflows and logistics rather than circadian timing.",
+    "keywords": [
+      "CAR T-cell therapy",
+      "B-cell lymphoma",
+      "Pooled analysis",
+      "Outcomes research"
+    ]
+  },
+  {
     "title": "Smart Water Analytics System for Demand Forecasting of Water Consumption and Analysis",
-    "conference": "International Conference on Advances in Computing Technologies",
+    "conference": "3rd Annual International Conference on Advances in Computing Technologies - 2020",
     "year": "2020",
     "image": "research/water-analytics.jpg",
     "link": "",
@@ -11,10 +38,10 @@
   },
   {
     "title": "A Survey on Intrusion Detection Systems using Deep Reinforcement Learning",
-    "conference": "International Conference on Artificial Intelligence and Data Science",
-    "year": "2022",
+    "conference": "14th International Conference on Advances in Computing, Control, and Telecommunication Technologies, ACT 2023",
+    "year": "2023",
     "image": "research/intrusion-detection.jpg",
-    "link": "",
+    "link": "https://www.scopus.com/pages/publications/85174412483",
     "authors": ["Arsalan Anwar", "Dr. D.G Jyothi"],
     "abstract": "Conducted a comprehensive survey of Deep Reinforcement Learning (DRL) techniques applied to cybersecurity intrusion detection systems.",
     "keywords": ["Cybersecurity", "Deep Reinforcement Learning", "Survey Research", "AI in Security"]

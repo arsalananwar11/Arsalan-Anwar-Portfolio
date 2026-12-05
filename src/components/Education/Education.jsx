@@ -4,8 +4,12 @@ import { getImageURL } from '../../utils';
 
 export default function Education() {
   return (
-    <section id="education" className="max-w-full mx-auto px-4 py-16 sm:py-16">
-      <h2 className="text-3xl sm:text-4xl font-extrabold text-center bg-gradient-to-r from-blue-700 via-blue-500 to-blue-800 bg-clip-text text-transparent mb-12 tracking-tight">
+    <section
+      id="education"
+      aria-labelledby="education-title"
+      className="max-w-full mx-auto px-4 py-16 sm:py-16"
+    >
+      <h2 id="education-title" className="text-3xl sm:text-4xl font-extrabold text-center bg-gradient-to-r from-blue-700 via-blue-500 to-blue-800 bg-clip-text text-transparent mb-12 tracking-tight">
         Education
       </h2>
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-10 justify-center items-stretch">

@@ -1,652 +1,228 @@
-@import "../../vars.css";
-
 .container {
-  width: 100%;
+  width: min(1120px, calc(100% - 2.5rem));
   margin: 0 auto;
-  padding: 3rem 2rem;
-  background: linear-gradient(135deg, #fafbfc 0%, #f1f5f9 50%, #e2e8f0 100%);
-  font-family: 'Inter', 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
-  position: relative;
-  overflow: hidden;
+  padding: 4.5rem 0;
+  scroll-margin-top: 5rem;
 }
 
 .header {
-  text-align: center;
-  margin-bottom: 3rem;
-}
-
-.title {
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 800;
-  color: #1e293b;
-  margin: 0 0 0.75rem 0;
-  background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.subtitle {
-  font-size: clamp(1rem, 3vw, 1.1rem);
-  color: #475569;
-  font-weight: 500;
-  max-width: 600px;
-  margin: 0 auto;
-  line-height: 1.6;
-}
-
-.showcase {
-  display: grid;
-  grid-template-columns: 400px 1fr;
-  gap: 1.5rem;
-  margin-bottom: 3rem;
-}
-
-.filters {
-  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
-  border-radius: 1.5rem;
-  padding: 1.5rem;
-  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.08);
-  border: 1px solid rgba(226, 232, 240, 0.6);
-  height: fit-content;
-  min-height: 400px;
-  backdrop-filter: blur(10px);
-}
-
-.filtersTitle {
-  margin-bottom: 1.5rem;
-  color: #1e40af;
-  font-size: 1.25rem;
-  font-weight: 600;
-  text-align: center;
-}
-
-.companyItem {
-  padding: 1rem;
-  margin-bottom: 0.75rem;
-  border-radius: 0.75rem;
-  cursor: pointer;
-  background: linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
-  color: #334155;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  border: 2px solid transparent;
-  font-weight: 500;
-  position: relative;
-  overflow: hidden;
-}
-
-.companyItem::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.1), transparent);
-  transition: left 0.5s ease;
-}
-
-.companyItem:hover::before {
-  left: 100%;
-}
-
-.companyItem:hover {
-  background: linear-gradient(145deg, #eff6ff 0%, #dbeafe 100%);
-  border-color: #3b82f6;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.15);
-}
-
-.companyItem.active {
-  background: linear-gradient(145deg, #1e40af 0%, #082971 100%);
-  color: white;
-  border-color: #1e40af;
-  font-weight: 600;
-  box-shadow: 0 8px 25px rgba(30, 64, 175, 0.3);
-  transform: translateY(-2px);
-}
-
-.companyItemContent {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  position: relative;
-  z-index: 1;
-}
-
-.companyLogo {
-  width: 2rem;
-  height: 2rem;
-  border-radius: 0.5rem;
-  border: 2px solid #e2e8f0;
-  transition: all 0.3s ease;
-}
-
-.companyLogo.active {
-  border-color: rgba(255, 255, 255, 0.8);
-  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
-}
-
-.companyName {
-  margin: 0;
-  font-size: 0.85rem;
-  font-weight: 600;
-  line-height: 1.3;
-  flex: 1;
-}
-
-.carousel {
-  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
-  border-radius: 1.5rem;
-  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.08);
-  border: 1px solid rgba(226, 232, 240, 0.6);
-  overflow: hidden;
-  position: relative;
-  min-height: 400px;
-  backdrop-filter: blur(10px);
-}
-
-.companyHeader {
-  padding: 1rem;
-  border-bottom: 1px solid #e2e8f0;
-  text-align: center;
-  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
-}
-
-.companyHeaderContent {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  margin-bottom: 0rem;
-}
-
-.companyLogoLarge {
-  width: 3rem;
-  height: 3rem;
-  border-radius: 1rem;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-}
-
-.companyTitle {
-  font-size: clamp(1.5rem, 2vw, 1.5rem);
-  font-weight: 800;
-  margin: 0;
-  color: #1e40af;
-}
-
-.companyDuration {
-  color: #64748b;
-  font-size: 1rem;
-  margin: 0;
-  font-weight: 500;
-}
-
-.carouselContent {
-  padding: 1rem;
-  min-height: 400px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.roleCard {
-  padding: 1.5rem;
-  background: linear-gradient(145deg, #f8fafc 0%, #f6f1f9 100%);
-  border-radius: 1rem;
-  border: 2px solid #e2e8f0;
-  margin-bottom: 1rem;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  position: relative;
-  overflow: hidden;
-}
-
-.roleCard::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, #e9eef6, #e2daf5, #d6f4f9);
-  transform: scaleX(0);
-  transition: transform 0.3s ease;
-}
-
-.roleCard.active {
-  border-color: #dfdfdf;
-  background: linear-gradient(145deg, #f7f7f7, #ebf1f9, #f2ebfb);
-  box-shadow: 0 8px 25px rgba(131, 140, 153, 0.15);
-  transform: translateY(-2px);
-}
-
-.roleCard.active::before {
-  transform: scaleX(1);
-}
-
-.roleHeader {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1.5rem;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  padding-bottom: 1rem;
-  border-bottom: 2px solid #e2e8f0;
-}
-
-.roleTitle {
-  font-size: 1.25rem;
-  font-weight: 700;
-  margin: 0;
-  color: #1e293b;
-  flex: 1;
-}
-
-.roleMeta {
-  display: flex;
-  gap: 1rem;
-  font-size: 0.9rem;
-  color: #64748b;
-  font-weight: 500;
-}
-
-.achievementsSection {
-  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
-  border-radius: 0.75rem;
-  padding: 1.5rem;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
-}
-
-.achievementsHeader {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 1.25rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 2px solid #f0f9ff;
-}
-
-.achievementsIcon {
-  width: 1.5rem;
-  height: 1.5rem;
-  color: #ffffff;
-  background: linear-gradient(135deg, #00d916 0%, #00d916 100%);
-  padding: 0.25rem;
-  border-radius: 50%;
-  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.2);
-}
-
-.achievementsTitle {
-  font-size: 1.1rem;
-  font-weight: 700;
-  color: #323232;
-  margin: 0;
-  letter-spacing: 0.5px;
-}
-
-.achievementsList {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-.achievementItem {
-  display: flex;
-  gap: 0.5rem;
-  padding: 0.5rem;
-  background: linear-gradient(145deg, #f6f8fb, #ebf1f9, #f2ebfb);
-  border-radius: 0.75rem;
-  border: 1px solid #ddf9ea;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  position: relative;
-  overflow: hidden;
-}
-
-.achievementItem::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(16, 185, 129, 0.05), transparent);
-  transition: left 0.5s ease;
-}
-
-.achievementItem:hover::before {
-  left: 100%;
-}
-
-.achievementItem:hover {
-  background: linear-gradient(145deg, #ecf0f6, #e4ecf7, #efe8f9);
-  transform: translateX(6px);
-  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.15);
-  border-color: #cccccc;
-}
-
-.achievementBullet {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0.4rem 0.5rem 0.4rem 0.5rem;
-  width: 1rem;
-  height: 1rem;
-  background: linear-gradient(135deg, #696969 0%, #595959 100%);
-  border-radius: 50%;
-  flex-shrink: 0;
-  box-shadow: 0 4px 12px rgba(180, 180, 180, 0.3);
-  position: relative;
-  z-index: 1;
-}
-
-.checkIcon {
-  width: 0.7rem;
-  height: 0.7rem;
-  color: white;
-  font-weight: bold;
-}
-
-.achievementText {
-  margin: 0;
-  line-height: 1.7;
-  font-size: 0.95rem;
-  color: #065f46;
-  font-weight: 500;
-  position: relative;
-  z-index: 1;
-}
-
-.carouselControls {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-shrink: 0;
-}
-
-.carouselButton {
-  background: linear-gradient(135deg, #1e40af 0%, #1e40af 100%);
-  color: white;
-  border: none;
-  border-radius: 50%;
-  width: 2.5rem;
-  height: 2.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  font-size: 1rem;
-  flex-shrink: 0;
-  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
-}
-
-.carouselButton:hover {
-  background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
-  transform: scale(1.1);
-  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
-}
-
-.roleCounter {
-  text-align: center;
-  color: #64748b;
-  font-size: 0.85rem;
-  font-weight: 600;
-  padding: 0.25rem 0.75rem;
-  background: linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
-  border-radius: 0.5rem;
-  border: 1px solid #e2e8f0;
-  min-width: 3rem;
-}
-
-/* Mobile responsive styles */
-@media screen and (max-width: 768px) {
-  .showcase {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-  
-  .container {
-    padding: 2rem 1rem;
-  }
-  
-  .filters {
-    min-height: auto;
-  }
-  
-  .carousel {
-    min-height: auto;
-  }
-  
-  .carouselContent {
-    min-height: auto;
-  }
-  
-  .achievementsSection {
-    padding: 1rem;
-  }
-  
-  .achievementItem {
-    padding: 0.75rem;
-  }
-  
-  /* Hide desktop experience view on mobile */
-  .showcase {
-    display: none !important;
-  }
-  
-  /* Show mobile experience view */
-  .mobileExperience {
-    display: block !important;
-  }
-}
-
-/* Mobile Experience View Styles */
-.mobileExperience {
-  display: none;
-  padding: 1rem 0;
-}
-
-.mobileExperienceTitle {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #1e40af;
-  text-align: center;
+  max-width: 700px;
   margin-bottom: 2rem;
 }
 
-.mobileCompanyList {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+.eyebrow {
+  margin: 0 0 0.65rem;
+  color: var(--portfolio-secondary);
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
 }
 
-.mobileCompanyCard {
-  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
-  border-radius: 1rem;
-  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
-  border: 1px solid rgba(226, 232, 240, 0.6);
-  overflow: hidden;
-  transition: all 0.3s ease;
-}
-
-.mobileCompanyHeader {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1.25rem;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  background: linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
-}
-
-.mobileCompanyHeader:hover {
-  background: linear-gradient(145deg, #eff6ff 0%, #dbeafe 100%);
-}
-
-.mobileCompanyInfo {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  flex: 1;
-}
-
-.mobileCompanyLogo {
-  width: 3rem;
-  height: 3rem;
-  border-radius: 0.75rem;
-  border: 2px solid #e2e8f0;
-}
-
-.mobileCompanyName {
-  font-size: 1.1rem;
-  font-weight: 600;
-  color: #1e293b;
-  margin: 0 0 0.25rem 0;
-}
-
-.mobileCompanyDuration {
-  font-size: 0.9rem;
-  color: #64748b;
+.title {
   margin: 0;
-  font-weight: 500;
-  display: none;
+  color: var(--portfolio-primary);
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  font-weight: 740;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
 }
 
-.mobileExpandIcon {
-  width: 1.5rem;
-  height: 1.5rem;
-  color: #64748b;
-  transition: transform 0.3s ease;
-  flex-shrink: 0;
+.subtitle {
+  max-width: 640px;
+  margin: 0.8rem 0 0;
+  color: var(--portfolio-text);
+  line-height: 1.65;
 }
 
-.mobileExpandIcon.expanded {
-  transform: rotate(90deg);
-  color: #1e40af;
-}
-
-.mobileRolesList {
-  padding: 0 1.25rem 1.25rem 1.25rem;
-  background: white;
-  border-top: 1px solid #e2e8f0;
-}
-
-.mobileRoleCard {
-  padding: 1rem;
-  margin-bottom: 1rem;
-  background: linear-gradient(145deg, #f8fafc 0%, #f1f5f9 100%);
-  border-radius: 0.75rem;
-  border: 1px solid #e2e8f0;
-}
-
-.mobileRoleCard:last-child {
-  margin-bottom: 0;
-}
-
-.mobileRoleHeader {
-  margin-bottom: 1rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid #e2e8f0;
-}
-
-.mobileRoleTitle {
-  font-size: 1.1rem;
-  font-weight: 700;
-  color: #1e293b;
-  margin: 0 0 0.5rem 0;
-}
-
-.mobileRoleMeta {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  font-size: 0.85rem;
-  color: #64748b;
-  font-weight: 500;
-}
-
-.mobileAchievementsSection {
-  background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
-  border-radius: 0.5rem;
-  padding: 1rem;
-  border: 1px solid #e2e8f0;
-}
-
-.mobileAchievementsTitle {
-  font-size: 1rem;
-  font-weight: 600;
-  color: #323232;
-  margin: 0 0 0.75rem 0;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.mobileAchievementsTitle::before {
-  content: '✓';
-  color: #00d916;
-  font-weight: bold;
+.focusAreas {
+  margin: 0.9rem 0 0;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--portfolio-tertiary);
+  background: var(--portfolio-tertiary-soft);
+  color: var(--portfolio-text);
   font-size: 0.9rem;
-}
-
-.mobileAchievementsList {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.mobileAchievementItem {
-  display: flex;
-  gap: 0.75rem;
-  padding: 0.75rem;
-  background: linear-gradient(145deg, #f6f8fb, #ebf1f9, #f2ebfb);
-  border-radius: 0.5rem;
-  border: 1px solid #ddf9ea;
-  transition: all 0.3s ease;
-}
-
-.mobileAchievementItem:hover {
-  background: linear-gradient(145deg, #ecf0f6, #e4ecf7, #efe8f9);
-  transform: translateX(4px);
-  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.1);
-}
-
-.mobileAchievementBullet {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 1.5rem;
-  height: 1.5rem;
-  background: linear-gradient(135deg, #696969 0%, #595959 100%);
-  border-radius: 50%;
-  flex-shrink: 0;
-  box-shadow: 0 2px 8px rgba(180, 180, 180, 0.3);
-}
-
-.mobileCheckIcon {
-  width: 0.8rem;
-  height: 0.8rem;
-  color: white;
-  font-weight: bold;
-}
-
-.mobileAchievementText {
-  margin: 0;
   line-height: 1.6;
-  font-size: 0.9rem;
-  color: #374151;
-  font-weight: 500;
 }
 
-/* Desktop - Hide mobile experience view */
-@media screen and (min-width: 769px) {
-  .mobileExperience {
-    display: none !important;
+.focusAreas strong {
+  color: var(--portfolio-primary);
+}
+
+.timeline {
+  position: relative;
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0 0 0 1.5rem;
+  list-style: none;
+}
+
+.additionalRoles {
+  margin: 1.25rem 0 0 1.5rem;
+}
+
+.additionalRolesToggle {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #b8cfc4;
+  border-radius: 999px;
+  background: var(--portfolio-secondary-soft);
+  color: var(--portfolio-secondary-strong);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.additionalRolesToggle:hover {
+  border-color: var(--portfolio-secondary);
+  background: #dce9e2;
+}
+
+.additionalRolesToggle:focus-visible {
+  outline: 3px solid var(--portfolio-tertiary);
+  outline-offset: 3px;
+}
+
+.additionalRolesToggle svg {
+  flex: 0 0 auto;
+}
+
+.timeline::before {
+  position: absolute;
+  top: 0.4rem;
+  bottom: 0.4rem;
+  left: 0.35rem;
+  width: 1px;
+  background: var(--portfolio-border);
+  content: "";
+}
+
+.timelineItem {
+  position: relative;
+}
+
+.timelineMarker {
+  position: absolute;
+  top: 1.35rem;
+  left: -1.5rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 2px solid var(--portfolio-white);
+  border-radius: 50%;
+  background: var(--portfolio-secondary);
+  box-shadow: 0 0 0 1px var(--portfolio-secondary);
+}
+
+.roleCard {
+  padding: 1.35rem 1.5rem;
+  border: 1px solid var(--portfolio-border);
+  border-radius: 0.9rem;
+  background: var(--portfolio-white);
+  box-shadow: 0 6px 20px rgb(15 23 42 / 4%);
+}
+
+.roleHeading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.roleOrganization {
+  margin: 0 0 0.3rem;
+  color: var(--portfolio-secondary-strong);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.roleTitle {
+  margin: 0;
+  color: var(--portfolio-primary);
+  font-size: 1.18rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.companyLogo {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  border: 1px solid var(--portfolio-border);
+  border-radius: 0.6rem;
+  background: var(--portfolio-white);
+  object-fit: contain;
+  padding: 0.2rem;
+}
+
+.roleDates {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.8rem;
+  margin: 0.45rem 0 0;
+  color: var(--portfolio-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.roleTenure {
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: var(--portfolio-secondary-soft);
+  color: var(--portfolio-text);
+  font-size: 0.74rem;
+  font-weight: 650;
+}
+
+.achievementList {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0.95rem 0 0;
+  padding-left: 1.15rem;
+  color: var(--portfolio-text);
+  font-size: 0.9rem;
+  line-height: 1.62;
+}
+
+.achievementList li::marker {
+  color: var(--portfolio-tertiary);
+}
+
+.timelineNote {
+  margin: 1rem 0 0 1.5rem;
+  color: var(--portfolio-muted);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 640px) {
+  .container {
+    width: calc(100% - 2rem);
+    padding: 3.25rem 0;
   }
-  
-  .showcase {
-    display: grid !important;
+
+  .roleCard {
+    padding: 1.05rem;
+  }
+
+  .roleTitle {
+    font-size: 1.05rem;
+  }
+
+  .achievementList {
+    font-size: 0.86rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .additionalRolesToggle {
+    transition: none;
   }
 }
